@@ -1,7 +1,8 @@
 # AWSBlogTweeter
 
 ## Summary
-Application to Tweet out the entries to the AWS Blog using the Twitter handle @AWSBlogUnreal ('Unofficial' would have exceeded Twitter's max length for a Twitter handle!)
+Application to Tweet out the entries to the AWS Blog using the Twitter handle @AWSBlogUnreal<br>
+_'Unofficial' would have exceeded Twitter's max length for a Twitter handle!_
 
 ## Step-by-step
 Every Y minutes:
@@ -14,5 +15,10 @@ Every Y minutes:
 - Unit tests
 - Break-up app.js
 - Simplify logging to not output all of what it returned by twitter
-- Implement SAM/AWS CloudFormation
+- Implement SAM/AWS CloudFormation/Local Lambda & Local DynamoDB
 - Integrate with VSCode's AWS Plugin
+- Implement Typescript?
+- Automated back-ups of DynamoDB tables.
+
+## Long-term upgrades to the application
+- AWS Elastic Beanstalk/API Gateway/Lambda - Front-end for adding TwitterHandles
