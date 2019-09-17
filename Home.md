@@ -15,7 +15,7 @@ Every Y minutes:
 - Unit tests
 - Break-up app.js
 - Simplify logging to not output all of what it returned by twitter
-- Implement SAM/AWS CloudFormation/Local Lambda [Done]
+- Implement SAM/AWS CloudFormation/Local Lambda - Push to remote
 - Implement local DynamoDB
 - Integrate with VSCode's AWS Plugin
 - Implement Typescript?
