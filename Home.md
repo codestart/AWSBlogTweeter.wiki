@@ -15,10 +15,16 @@ Every Y minutes:
 - Unit tests
 - Break-up app.js
 - Simplify logging to not output all of what it returned by twitter
-- Implement SAM/AWS CloudFormation/Local Lambda & Local DynamoDB
+- Implement SAM/AWS CloudFormation/Local Lambda [Done]
+- Implement local DynamoDB
 - Integrate with VSCode's AWS Plugin
 - Implement Typescript?
-- Automated back-ups of DynamoDB tables.
+- Automated back-ups of DynamoDB tables
+
+## What's missing from a proper CI/CD process?
+- Move from GitHub to AWS Code Commit?
+- Move from VSCode to Cloud9?
+- Implement a Jenkins solution?
 
 ## Long-term upgrades to the application
 - AWS Elastic Beanstalk/API Gateway/Lambda - Front-end for adding TwitterHandles
