@@ -28,4 +28,4 @@ Every Y minutes:
 - Implement a Jenkins solution?
 
 ## Long-term upgrades to the application
-- AWS Elastic Beanstalk/API Gateway/Lambda - Front-end for adding TwitterHandles
+- AWS Elastic Beanstalk/API Gateway/Lambda - Front-end for adding TwitterHandles and Enabling re-sending of a tweet
