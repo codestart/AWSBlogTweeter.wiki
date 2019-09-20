@@ -20,6 +20,7 @@ Every Y minutes:
 - Integrate with VSCode's AWS Plugin
 - Implement Typescript?
 - Automated back-ups of DynamoDB tables
+- Implement setting 'published' flag to false so a tweet is re-published
 
 ## What's missing from a proper CI/CD process?
 - Move from GitHub to AWS Code Commit?
