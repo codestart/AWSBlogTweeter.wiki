@@ -1,0 +1,15 @@
+## SAM
+https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md
+
+## Jasmine
+https://www.guru99.com/node-js-testing-jasmine.html
+https://jasmine.github.io/setup/nodejs.html
+
+## SAM Policy Template List
+https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-policy-template-list.html
+
+## Docker
+https://afourtech.com/guide-docker-commands-examples/
+
+## VSCode - AWS Extension
+https://github.com/aws/aws-toolkit-vscode/blob/master/extension-readme.md
