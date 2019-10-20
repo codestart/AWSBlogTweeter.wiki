@@ -20,12 +20,12 @@ Every Y minutes:
 - Integrate with VSCode's AWS Plugin
 - Implement Typescript?
 - Automated back-ups of DynamoDB tables
-- Implement setting 'published' flag to false so a tweet is re-published
+- Implement setting 'published' flag to false so a tweet is re-published [DONE]
+- Implement using commas in list of author names in place of A and B and C and D
 
 ## What's missing from a proper CI/CD process?
-- Move from GitHub to AWS Code Commit?
-- Move from VSCode to Cloud9?
-- Implement a Jenkins solution?
+- Implement AWS CodeBuild
+- Point it at GitHub repo
 
 ## Long-term upgrades to the application
 - AWS Elastic Beanstalk/API Gateway/Lambda - Front-end for adding TwitterHandles and Enabling re-sending of a tweet
