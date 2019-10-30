@@ -19,7 +19,7 @@ Every Y minutes:
 - Implement local DynamoDB
 - Integrate with VSCode's AWS Plugin
 - Implement Typescript?
-- Automated back-ups of DynamoDB tables
+- Automated back-ups of DynamoDB tables [IN_PROGRESS]
 - Implement setting 'published' flag to false so a tweet is re-published [DONE]
 - Implement using commas in list of author names in place of A and B and C and D
 
