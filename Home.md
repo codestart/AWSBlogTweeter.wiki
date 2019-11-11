@@ -4,6 +4,14 @@
 Application to Tweet out the entries to the AWS Blog using the Twitter handle @AWSBlogUnreal<br>
 _'Unofficial' would have exceeded Twitter's max length for a Twitter handle!_
 
+## Next Steps: 11th Nov. 2019
+1. Edit the SAM config file to point at the _dev lambda
+1. Build, Deploy, etc. the Local lambda using SAM
+1. Run single test sending 5 latest tweets to test Twitter a/c
+1. Wait a day or two and re-run with 5 different tweets (not testing the DB checking process)
+1. Wait a further day and re-test this time with over-lapping numbers
+1. Test setting the published flag to false after entering a twitter handle
+
 ## Step-by-step
 Every Y minutes:
 1. Call to AWS Blog site to get the latest X blog entries.
@@ -12,12 +20,12 @@ Every Y minutes:
 1. Publish Blog Name, Hashtag & URL to Twitter (possibly multiple times)
 
 ## Updates due
-- Unit tests
+- Unit tests - Some, need more, need coverage report.
 - Break-up app.js
-- Simplify logging to not output all of what it returned by twitter
+- Simplify logging to not output all of what it returned by twitter [DONE]
 - Implement SAM/AWS CloudFormation/Local Lambda - Push to remote
-- Implement local DynamoDB
-- Integrate with VSCode's AWS Plugin
+- Implement local DynamoDB - Not sure this is a good idea. Heard bad things.
+- Integrate with VSCode's AWS Plugin [DONE]
 - Implement Typescript?
 - Automated back-ups of DynamoDB tables [IN_PROGRESS]
 - Implement setting 'published' flag to false so a tweet is re-published [DONE]
