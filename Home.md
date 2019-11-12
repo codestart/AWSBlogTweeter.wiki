@@ -31,6 +31,10 @@ Every Y minutes:
 - Implement setting 'published' flag to false so a tweet is re-published [DONE]
 - Implement using commas in list of author names in place of A and B and C and D
 
+## Bug fixes
+- Add email on error & fail
+  E.g. Where a Twitter handle has an Err 3. code. 
+
 ## What's missing from a proper CI/CD process?
 - Implement AWS CodeBuild
 - Point it at GitHub repo
