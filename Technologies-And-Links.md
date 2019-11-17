@@ -4,6 +4,7 @@ https://github.com/awslabs/serverless-application-model/blob/master/versions/201
 ## Jasmine
 * https://www.guru99.com/node-js-testing-jasmine.html
 * https://jasmine.github.io/setup/nodejs.html
+* https://github.com/bbachi/jasmine-testing-server (Example of Jasmine with config from .js file)
 
 ## SAM Policy Template List
 https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-policy-template-list.html
