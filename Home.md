@@ -20,23 +20,24 @@ Every Y minutes:
 1. Publish Blog Name, Hashtag & URL to Twitter (possibly multiple times)
 
 ## Updates due
-- Unit tests - Some, need more, need coverage report.
+- Unit tests - Some, need more, need coverage report. Karma?
 - Break-up app.js
 - Simplify logging to not output all of what it returned by twitter [DONE]
-- Implement SAM/AWS CloudFormation/Local Lambda - Push to remote
+- Implement SAM/AWS CloudFormation/Local Lambda - Push to remote [DONE]
 - Implement local DynamoDB - Not sure this is a good idea. Heard bad things.
 - Integrate with VSCode's AWS Plugin [DONE]
 - Implement Typescript?
-- Automated back-ups of DynamoDB tables [IN_PROGRESS]
+- Automated back-ups of DynamoDB tables [DONE]
 - Implement setting 'published' flag to false so a tweet is re-published [DONE]
-- Implement using commas in list of author names in place of A and B and C and D
+- Implement using commas in list of author names in place of A and B and C and D [DONE]
+- The error codes coming from Twitter: MUST be emailed to me so I know something's happened.
 
 ## Bug fixes
 - Add email on error & fail
   E.g. Where a Twitter handle has an Err 3. code. 
 
 ## What's missing from a proper CI/CD process?
-- Implement AWS CodeBuild
+- Implement AWS CodeBuild (check out Amplify)
 - Point it at GitHub repo
 
 ## Long-term upgrades to the application
