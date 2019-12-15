@@ -24,11 +24,11 @@ Every Y minutes:
 - Break-up app.js
 - Simplify logging to not output all of what it returned by twitter [DONE]
 - Implement SAM/AWS CloudFormation/Local Lambda - Push to remote [DONE]
-- Implement local DynamoDB - Not sure this is a good idea. Heard bad things.
 - Integrate with VSCode's AWS Plugin [DONE]
 - Implement Typescript?
 - Automated back-ups of DynamoDB tables [DONE]
 - Implement setting 'published' flag to false so a tweet is re-published [DONE]
+Does this need a new table which holds a hash of published tweets? What are the rules around published tweets?
 - Implement using commas in list of author names in place of A and B and C and D [DONE]
 - The error codes coming from Twitter: MUST be emailed to me so I know something's happened.
 
@@ -37,8 +37,10 @@ Every Y minutes:
   E.g. Where a Twitter handle has an Err 3. code. 
 
 ## What's missing from a proper CI/CD process?
-- Implement AWS CodeBuild (check out Amplify)
+- Implement AWS CodeBuild
 - Point it at GitHub repo
 
 ## Long-term upgrades to the application
 - AWS Elastic Beanstalk/API Gateway/Lambda - Front-end for adding TwitterHandles and Enabling re-sending of a tweet
+- AWS Amplify for simple static website
+- Implement local DynamoDB - Not sure this is a good idea. Heard bad things.
