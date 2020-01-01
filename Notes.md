@@ -4,7 +4,7 @@
 Application to Tweet out the entries to the AWS Blog using the Twitter handle @AWSBlogUnreal<br>
 _'Unofficial' would have exceeded Twitter's max length for a Twitter handle!_
 
-## Next Steps: 11th Nov. 2019
+## Next Steps: 11th Nov. 2019 - Changed this process to implement side-by-side versions (email & twitter, new & old)
 1. Edit the SAM config file to point at the _dev lambda
 1. Build, Deploy, etc. the Local lambda using SAM
 1. Run single test sending 5 latest tweets to test Twitter a/c
@@ -28,7 +28,9 @@ Every Y minutes:
 - Implement Typescript?
 - Automated back-ups of DynamoDB tables [DONE]
 - Implement setting 'published' flag to false so a tweet is re-published [DONE]
-Does this need a new table which holds a hash of published tweets? What are the rules around published tweets?
+  - Does this need a new table which holds a hash of published tweets?
+  - What are the rules around published tweets?
+  - How can we not incrememnt a user's tweet count when just updating their twitter handle with the unpublished flag
 - Implement using commas in list of author names in place of A and B and C and D [DONE]
 - The error codes coming from Twitter: MUST be emailed to me so I know something's happened.
 
