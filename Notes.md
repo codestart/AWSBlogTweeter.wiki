@@ -21,7 +21,8 @@ Every Y minutes:
 
 ## Updates due
 - Unit tests - Some, need more, need coverage report. Karma?
-- Break-up app.js
+- Break-up app.js - Do I need to pull out the formation of the HTTP call and use a .json file in Dev mode?
+- Can I add the SAM commands to the package.json so they have short forms?
 - Simplify logging to not output all of what it returned by twitter [DONE]
 - Implement SAM/AWS CloudFormation/Local Lambda - Push to remote [DONE]
 - Integrate with VSCode's AWS Plugin [DONE]
