@@ -15,3 +15,6 @@ https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/s
 
 ## VSCode - AWS Extension
 https://github.com/aws/aws-toolkit-vscode/blob/master/extension-readme.md
+
+## Twitter API Usage rules
+https://help.twitter.com/en/rules-and-policies/twitter-automation
