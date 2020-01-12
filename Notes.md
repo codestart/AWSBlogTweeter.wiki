@@ -34,6 +34,7 @@ Every Y minutes:
   - How can we not incrememnt a user's tweet count when just updating their twitter handle with the unpublished flag
 - Implement using commas in list of author names in place of A and B and C and D [DONE]
 - The error codes coming from Twitter: MUST be emailed to me so I know something's happened.
+- should I automatically DM every user who's handle I mention? May get more followers. 
 
 ## Bug fixes
 - Add email on error & fail
